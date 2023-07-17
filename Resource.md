@@ -9,5 +9,5 @@ https://dl.acm.org/doi/pdf/10.1145/3570638
 https://link.springer.com/article/10.1007/s11227-017-2091-x
 
 
-* 深層学習コンパイラスタックと最適化
+* 深層学習コンパイラスタックと最適化  
 https://zenn.dev/acd1034/articles/230325-dl-compiler-overview
